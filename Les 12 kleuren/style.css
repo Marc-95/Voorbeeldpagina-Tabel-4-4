@@ -1,0 +1,59 @@
+/* Algemene stijl */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Header en footer */
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+}
+
+footer {
+    background-color: #34495e;
+    color: white;
+    padding: 15px;
+}
+
+/* Tabel */
+table {
+    margin: 30px auto;
+    border-collapse: collapse;
+}
+
+td {
+    width: 150px;
+    height: 150px;
+    border: 2px solid #000;
+    vertical-align: middle;
+    font-weight: bold;
+}
+
+/* Achtergrondkleuren per cel */
+#cel1  { background-color: #ffadad; }
+#cel2  { background-color: #ffd6a5; }
+#cel3  { background-color: #fdffb6; }
+#cel4  { background-color: #caffbf; }
+
+#cel5  { background-color: #9bf6ff; }
+#cel6  { background-color: #a0c4ff; }
+#cel7  { background-color: #bdb2ff; }
+#cel8  { background-color: #ffc6ff; }
+
+#cel9  { background-color: #f1c40f; }
+#cel10 { background-color: #1abc9c; }
+#cel11 { background-color: #e67e22; }
+#cel12 { background-color: #e84393; }
+
+#cel13 { background-color: #6c5ce7; }
+#cel14 { background-color: #00cec9; }
+#cel15 { background-color: #fab1a0; }
+#cel16 { background-color: #81ecec; }
+
+/* Afbeeldingen */
+img {
+    max-width: 100px;
+}
